@@ -1,0 +1,33 @@
+name: BassLab
+options:
+  deploymentTarget:
+    iOS: "16.0"
+targets:
+  BassLab:
+    type: application
+    platform: iOS
+    sources:
+      - App.swift
+      - AudioEngine.swift
+      - Library.swift
+      - LibraryView.swift
+      - EQView.swift
+    info:
+      path: Info.plist
+      properties:
+        CFBundleDisplayName: BassLab
+        UILaunchScreen: {}
+        UIBackgroundModes: [audio]
+        UIFileSharingEnabled: true
+        LSSupportsOpeningDocumentsInPlace: true
+        UISupportedInterfaceOrientations: [UIInterfaceOrientationPortrait]
+        CFBundleDocumentTypes:
+          - CFBundleTypeName: Audio
+            LSHandlerRank: Alternate
+            LSItemContentTypes: [public.audio]
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: com.myname.basslab
+        SWIFT_VERSION: "5.0"
+        TARGETED_DEVICE_FAMILY: "1"
+    scheme: {}
